@@ -1,0 +1,4 @@
+node_modules/
+portfolio-dist.zip
+*.zip
+vite.config.js.timestamp*
